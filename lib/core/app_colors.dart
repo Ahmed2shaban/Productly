@@ -14,3 +14,4 @@ class AppColors {
   static const Color outOfStock = Color(0xFFFF5A5A);
   static const Color divider = Color(0xFF333333);
 }
+

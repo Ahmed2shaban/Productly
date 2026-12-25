@@ -43,3 +43,4 @@ void main() {
     expect(product.reviewsCount, 0);
   });
 }
+

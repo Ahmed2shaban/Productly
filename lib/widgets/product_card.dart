@@ -96,3 +96,4 @@ class ProductCard extends StatelessWidget {
     );
   }
 }
+

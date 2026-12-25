@@ -49,3 +49,4 @@ class DetailRow extends StatelessWidget {
     );
   }
 }
+

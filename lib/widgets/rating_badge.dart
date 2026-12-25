@@ -33,3 +33,4 @@ class RatingBadge extends StatelessWidget {
     );
   }
 }
+
