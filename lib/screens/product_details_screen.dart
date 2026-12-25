@@ -5,10 +5,6 @@ import '../models/product_model.dart';
 import '../widgets/circle_icon_button.dart';
 import '../widgets/detail_row.dart';
 
-/// Second screen: every detail of the selected product.
-///
-/// The [ProductModel] arrives through the constructor from the products
-/// screen, so this screen makes no API request of its own.
 class ProductDetailsScreen extends StatefulWidget {
   const ProductDetailsScreen({super.key, required this.product});
 
@@ -84,9 +80,8 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
                     top: 16,
                     right: 20,
                     child: CircleIconButton(
-                      icon: _isFavourite
-                          ? Icons.favorite
-                          : Icons.favorite_border,
+                      icon:
+                          _isFavourite ? Icons.favorite : Icons.favorite_border,
                       onPressed: () {
                         setState(() => _isFavourite = !_isFavourite);
                       },

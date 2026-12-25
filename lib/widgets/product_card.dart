@@ -4,7 +4,6 @@ import '../core/app_colors.dart';
 import '../models/product_model.dart';
 import 'rating_badge.dart';
 
-/// One product in the grid: image, rating, title and price.
 class ProductCard extends StatelessWidget {
   const ProductCard({
     super.key,

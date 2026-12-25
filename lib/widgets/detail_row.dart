@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 
-/// A label/value row on the details screen, e.g. "Brand: TechPro".
 class DetailRow extends StatelessWidget {
   const DetailRow({
     super.key,

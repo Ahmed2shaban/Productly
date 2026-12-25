@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Colors taken from the provided Productly design.
 class AppColors {
   AppColors._();
 

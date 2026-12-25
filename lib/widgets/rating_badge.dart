@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 
-/// The small "★ 4.5" pill shown on top of a product image.
 class RatingBadge extends StatelessWidget {
   const RatingBadge({super.key, required this.rating});
 

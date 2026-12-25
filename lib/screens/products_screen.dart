@@ -8,7 +8,6 @@ import '../widgets/product_card.dart';
 import '../widgets/product_search_field.dart';
 import 'product_details_screen.dart';
 
-/// First screen: search field + a grid of products from DummyJSON.
 class ProductsScreen extends StatefulWidget {
   const ProductsScreen({super.key});
 
@@ -26,7 +25,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
   @override
   void initState() {
     super.initState();
-    // The single API request of the whole app.
+
     _productsFuture = _apiService.fetchProducts();
   }
 
@@ -42,8 +41,6 @@ class _ProductsScreenState extends State<ProductsScreen> {
     });
   }
 
-  /// Search is local: it filters the products that were already fetched,
-  /// so typing in the search field never triggers another API request.
   List<ProductModel> _filterProducts(List<ProductModel> products) {
     final query = _searchQuery.trim().toLowerCase();
     if (query.isEmpty) return products;

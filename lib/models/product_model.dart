@@ -1,7 +1,3 @@
-/// Represents one product returned by the DummyJSON API.
-///
-/// The details screen receives an instance of this model through its
-/// constructor, so no second API request is needed there.
 class ProductModel {
   const ProductModel({
     required this.id,
@@ -28,12 +24,8 @@ class ProductModel {
   final String thumbnail;
   final List<String> images;
 
-  /// DummyJSON returns the reviews themselves as a list, so the number of
-  /// reviews shown in the UI is the length of that list.
   final int reviewsCount;
 
-  /// The image shown on the details screen: the first full-size image when
-  /// the API provides one, otherwise the thumbnail.
   String get imageUrl => images.isNotEmpty ? images.first : thumbnail;
 
   bool get isInStock => stock > 0;
@@ -49,7 +41,6 @@ class ProductModel {
       price: (json['price'] as num?)?.toDouble() ?? 0,
       rating: (json['rating'] as num?)?.toDouble() ?? 0,
       stock: (json['stock'] as num?)?.toInt() ?? 0,
-      // Some DummyJSON products have no brand.
       brand: json['brand'] as String? ?? 'Unknown',
       category: json['category'] as String? ?? '',
       thumbnail: json['thumbnail'] as String? ?? '',

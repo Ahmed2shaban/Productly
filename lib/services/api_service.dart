@@ -4,11 +4,6 @@ import 'package:http/http.dart' as http;
 
 import '../models/product_model.dart';
 
-/// Handles every network request to the DummyJSON API.
-///
-/// The app makes only one request: fetching the products list. Searching is
-/// done locally on that list, and the details screen receives the selected
-/// [ProductModel] through its constructor.
 class ApiService {
   ApiService({http.Client? client}) : _client = client ?? http.Client();
 
@@ -32,8 +27,7 @@ class ApiService {
 
     return productsJson
         .map(
-          (product) =>
-              ProductModel.fromJson(product as Map<String, dynamic>),
+          (product) => ProductModel.fromJson(product as Map<String, dynamic>),
         )
         .toList();
   }

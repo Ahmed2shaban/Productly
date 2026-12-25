@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 
-/// The rounded search field at the top of the products screen.
 class ProductSearchField extends StatelessWidget {
   const ProductSearchField({
     super.key,

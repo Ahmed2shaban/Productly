@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// A round, translucent icon button, used for back / favourite / search.
 class CircleIconButton extends StatelessWidget {
   const CircleIconButton({
     super.key,
