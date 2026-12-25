@@ -1,0 +1,19 @@
+{
+    "name": "Productly",
+    "short_name": "Productly",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0E0E14",
+    "theme_color": "#6C4CF1",
+    "description": "A simple e-commerce app built with Flutter and the DummyJSON API.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
